@@ -194,6 +194,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [pi-anthropic-auth](https://github.com/gotgenes/pi-anthropic-auth) — Anthropic OAuth compatibility.
 - [pi-gitlab-duo](https://github.com/badlogic/pi-gitlab-duo) — GitLab Duo provider extension.
 - [pi-llama-cpp](https://github.com/gsanhueza/pi-llama-cpp) — llama.cpp integration for local models.
+- [pi-morse-provider](https://github.com/trymorse/pi-morse-provider) — Provider for Morse: uncensored and standard open-weight models (DeepSeek, GLM, Kimi, Qwen) through a private, OpenAI-compatible API.
 - [pi-synthetic](https://github.com/aliou/pi-synthetic) — Provider for Synthetic (open-source models via Anthropic-compatible API).
 
 ## MCP, ACP & Code Intelligence
