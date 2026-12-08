@@ -263,6 +263,7 @@ Cross-agent tools with explicit pi support.
 - [magic-context](https://github.com/cortexkit/magic-context) — Self-managing memory; "the hippocampus for coding agents."
 - [mco](https://github.com/mco-org/mco) — Run selected agents and models in parallel, compare raw answers.
 - [memorix](https://github.com/AVIDS2/memorix) — Cross-agent memory layer via MCP.
+- [Muxflow](https://github.com/gal064/muxflow) — Runs pi, Claude Code, and Codex in local or remote tmux sessions, with SSH access and desktop and Android notifications when an agent needs input.
 - [opencode-power-pack](https://github.com/waybarrios/opencode-power-pack) — 45 rigorous skills for Codex, OpenCode, and pi.
 - [yylo](https://github.com/yylo-dev/yylo) — Command-line orchestrator for coding agents: Pi and Codex subagents, a dedicated branch/worktree per task, and typed task, validation, merge, and release-readiness boundaries.
 
