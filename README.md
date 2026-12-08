@@ -145,6 +145,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 
 ## Workflow & Autonomy
 
+- [pi-coding-harness](https://github.com/0xZeus1111/pi-coding-harness) — Unofficial quality-gate harness template: exit-code verification gates (done = verify exit 0, not the agent's word), human-approval trails, guardrail memory, tool-call interception. Ships AGENTS.md + skills + scripts as one copy-in template. `pi install npm:pi-coding-harness`
 - [pi-autoresearch](https://github.com/nicobailon/pi-autoresearch) — Autonomous experiment loop.
 - [pi-interactive-shell](https://github.com/nicobailon/pi-interactive-shell) — The agent drives interactive CLIs in an observable PTY overlay; you can take over anytime.
 - [pi-model-switch](https://github.com/nicobailon/pi-model-switch) — Let the agent switch models on its own.
