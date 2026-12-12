@@ -193,6 +193,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [meridian](https://github.com/rynfar/meridian) — Use a Claude Max subscription with pi, OpenCode, Droid, Aider, and more.
 - [pi-anthropic-auth](https://github.com/gotgenes/pi-anthropic-auth) — Anthropic OAuth compatibility.
 - [pi-gitlab-duo](https://github.com/badlogic/pi-gitlab-duo) — GitLab Duo provider extension.
+- [pi-kunavo](https://github.com/cooldk/pi-kunavo) — Populate pi’s model picker with Kunavo chat models, context limits and listed prices from a cached catalog.
 - [pi-llama-cpp](https://github.com/gsanhueza/pi-llama-cpp) — llama.cpp integration for local models.
 - [pi-synthetic](https://github.com/aliou/pi-synthetic) — Provider for Synthetic (open-source models via Anthropic-compatible API).
 
