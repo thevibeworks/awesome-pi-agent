@@ -191,6 +191,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 
 - [groq-anthropic-bridge](https://github.com/badlogic/groq-anthropic-bridge) — Anthropic-API-to-Groq/OpenAI bridge for Kimi K2 and friends.
 - [meridian](https://github.com/rynfar/meridian) — Use a Claude Max subscription with pi, OpenCode, Droid, Aider, and more.
+- [pi-antigravity-native](https://github.com/roddcode/pi-antigravity-native) — Google Antigravity ACP bridge for Pi and Gentle Shell, with native tool calls, streamed thinking and subscription quota visibility.
 - [pi-anthropic-auth](https://github.com/gotgenes/pi-anthropic-auth) — Anthropic OAuth compatibility.
 - [pi-gitlab-duo](https://github.com/badlogic/pi-gitlab-duo) — GitLab Duo provider extension.
 - [pi-llama-cpp](https://github.com/gsanhueza/pi-llama-cpp) — llama.cpp integration for local models.
