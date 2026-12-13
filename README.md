@@ -205,6 +205,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [pi-codeindex](https://github.com/akaza21/pi-codeindex) — Call graphs, structural search, and SCIP support for pi agents and the CLI.
 - [pi-gitnexus](https://github.com/tintinweb/pi-gitnexus) — GitNexus knowledge-graph integration.
 - [pi-mcp-adapter](https://github.com/nicobailon/pi-mcp-adapter) — Token-efficient MCP adapter.
+- [pi-mcp-bridge](https://github.com/XWIlluDelu/pi-mcp-bridge) — MCP server for reading and continuing native pi sessions from clients like Claude Desktop and Cursor.
 
 ## Sandboxes & Isolation
 
