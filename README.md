@@ -93,6 +93,7 @@ Web, desktop, mobile, and editor faces for the same agent.
 - [pi-gpui](https://github.com/bytesbay/pi-gpui) — Native desktop app in Rust and GPUI (no Electron) for macOS and Linux: one pi process per session, session tree, inline extension questions, plugins in any language; `/gpui` moves a terminal session into it.
 - [pi-gui](https://github.com/minghinmatthewlam/pi-gui) — Electron GUI app for the pi runtime.
 - [pi-mobile](https://github.com/ayagmar/pi-mobile) — Android client with session management over Tailscale.
+- [Pi^n](https://github.com/zhexusun10/Pi-n) — Desktop workbench for reviewing diffs and running Pi agents in parallel, with Git workspace changes passed to dependent tasks.
 - [pi-remote-web-ui](https://github.com/VVander/pi-remote-web-ui) — Minimal web GUI bound to localhost, reached over an SSH tunnel.
 - [pi-vscode](https://github.com/pithings/pi-vscode) — Minimal VS Code extension.
 - [pi-web](https://github.com/agegr/pi-web) — Web UI: session browsing, real-time chat, skill management, file preview.
