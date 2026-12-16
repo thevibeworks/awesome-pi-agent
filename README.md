@@ -149,6 +149,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [pi-interactive-shell](https://github.com/nicobailon/pi-interactive-shell) — The agent drives interactive CLIs in an observable PTY overlay; you can take over anytime.
 - [pi-model-switch](https://github.com/nicobailon/pi-model-switch) — Let the agent switch models on its own.
 - [pi-prompt-template-model](https://github.com/nicobailon/pi-prompt-template-model) — Model/skill/thinking frontmatter in prompt templates with auto-restore.
+- [pi-tl](https://github.com/aholbreich/pi-tl) — Task board you share with your coding agent, kept in Git: board, now/next summary, refine and implement shortcuts, and agent tools to claim and update tasks.
 
 ## UI & Interaction
 
