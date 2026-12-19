@@ -149,6 +149,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 ## Workflow & Autonomy
 
 - [pi-autoresearch](https://github.com/nicobailon/pi-autoresearch) — Autonomous experiment loop.
+- [pi-coding-harness](https://github.com/0xZeus1111/pi-coding-harness) — Quality-gate template: done means a verify script exits 0, not the agent's word; adds human-approval trails and guardrail memory.
 - [pi-goal](https://github.com/mrq1911/pi-goal) — /goal that keeps pi working until a reviewer, trusting only evidence in the conversation, finds the objective met; adds nothing to the system prompt or tools.
 - [pi-interactive-shell](https://github.com/nicobailon/pi-interactive-shell) — The agent drives interactive CLIs in an observable PTY overlay; you can take over anytime.
 - [pi-model-switch](https://github.com/nicobailon/pi-model-switch) — Let the agent switch models on its own.
