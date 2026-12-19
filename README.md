@@ -58,10 +58,13 @@ The official project and its immediate family.
 - [pi-tutorial](https://github.com/earendil-works/pi-tutorial) — Experimental interactive tutorial mode for pi.
 - [mariozechner.at](https://mariozechner.at) — The author's blog; design rationale straight from the source.
 - [mpr: pi coding agent notes](https://github.com/crossjam/mpr/blob/main/content/pi_coding_agent.md) — Community writeup and context.
+- [Best Pi extensions for unattended runs](https://orbi.build/blog/best-pi-extensions/) — 20 extensions tested with no terminal or desktop session: which work for MCP, web search and subagents, and which change your config.
 
 ## Distros, Forks & Things Built on π
 
+- [Appello Harness](https://github.com/Darktenebr01/appello-harness) — Windows installer and Pi package with a self-hosted web/phone bridge, live browser demo, dynamic Ollama discovery, background jobs, and an Agent teamwork switch.
 - [Elflodge](https://github.com/elflodge/elflodge) — Run sandboxed Pi agents unattended and in parallel through one job API on your own machine, without a dedicated container per job; supports batch automation and structured results.
+- [Harness203](https://github.com/mathaix/harness203) — Open-source agent harness that runs as a Chrome extension, built on the Pi runtime: compare tabs, extract tables and replay tasks on sites where you’re already signed in.
 - [mu](https://github.com/qybaihe/mu) — pi-based agent where a small judge model makes routine calls at 30+ decision points, logged to a local ledger.
 - [oh-my-pi](https://github.com/can1357/oh-my-pi) — The heavyweight distro: hash-anchored edits, optimized tool harness, LSP, Python, browser, subagents, and more.
 - [Orbi](https://github.com/orbi-build/orbi) — Self-hosted issue-to-release loop: pi implements labeled GitHub issues, a separate pi session reviews, then it merges and tags.
@@ -79,6 +82,8 @@ The official project and its immediate family.
 - [omp-desktop](https://github.com/Omnividente/omp-desktop) — Independent Windows/Linux workspace for oh-my-pi with project and session management, provider controls, and native PTY terminals.
 - [omp-herdr-neighbors](https://github.com/ubranch/omp-herdr-neighbors) — Tells your OMP agent which other Herdr agents run beside it: hidden context with their tasks and last replies, refreshed only on change, plus same-file edit warnings.
 - [omp-nav-lens](https://github.com/narimanisakhanov-creator/omp-nav-lens) — See which code searches Oh My Pi repeats and how many bytes they return, locally and without extra model calls.
+- [omp-settings-ru](https://github.com/narimanisakhanov-creator/omp-settings-ru) — Read Oh My Pi’s `/settings` labels and descriptions in Russian without patching OMP.
+- [omp-statusline-studio](https://github.com/narimanisakhanov-creator/omp-statusline-studio) — Edit the Oh My Pi status line and compare layouts at narrower terminal widths before applying them.
 - [omp-uzbek-ste](https://github.com/ubranch/omp-uzbek-ste) — Plain-Uzbek replies under ASD-STE100 rules; `ask` is replaced by a numbered markdown "next step" table you answer with one digit, so decisions work from a phone chat.
 - [omp-you-should-know](https://github.com/ubranch/omp-you-should-know) — Contextual heads-up cards from a side model in the Oh My Pi terminal.
 - [PinkCollab](https://github.com/3xian/PinkCollab) — Native Android client for Oh My Pi (OMP): start coding sessions, follow live progress, and steer them from your phone.
@@ -89,16 +94,20 @@ The official project and its immediate family.
 Web, desktop, mobile, and editor faces for the same agent.
 
 - [agent-desktop](https://github.com/BaLaurent/agent-desktop) — Desktop application with native UI.
+- [Pi Bot](https://github.com/pibotspace/PiBot) — Local-first desktop app for coordinating named Pi agents with group chats, task handoffs, and approval gates.
 - [pi-chamber](https://github.com/WillianQ/pi-chamber) — Remote browser control room: concurrent sessions, files, and real terminals; another device takes over the live session with replay.
 - [pi-desktop](https://github.com/gustavonline/pi-desktop) — Native desktop shell (Tauri + Lit), extension-first and multi-session aware.
 - [pi-gpui](https://github.com/bytesbay/pi-gpui) — Native desktop app in Rust and GPUI (no Electron) for macOS and Linux: one pi process per session, session tree, inline extension questions, plugins in any language; `/gpui` moves a terminal session into it.
 - [pi-gui](https://github.com/minghinmatthewlam/pi-gui) — Electron GUI app for the pi runtime.
+- [pi-inspire](https://github.com/XWIlluDelu/pi-inspire) — Browser workbench for taking over a live terminal session, reviewing Git diffs, and running project shells.
 - [pi-mobile](https://github.com/ayagmar/pi-mobile) — Android client with session management over Tailscale.
+- [Pi^n](https://github.com/zhexusun10/Pi-n) — Desktop workbench for reviewing diffs and running Pi agents in parallel, with Git workspace changes passed to dependent tasks.
 - [pi-remote-web-ui](https://github.com/VVander/pi-remote-web-ui) — Minimal web GUI bound to localhost, reached over an SSH tunnel.
 - [pi-vscode](https://github.com/pithings/pi-vscode) — Minimal VS Code extension.
 - [pi-web](https://github.com/agegr/pi-web) — Web UI: session browsing, real-time chat, skill management, file preview.
 - [pi-web (jmfederico)](https://github.com/jmfederico/pi-web) — Web UI that keeps sessions alive in real workspaces.
 - [pi-webman](https://github.com/steelburn/pi-webman) — Local web cockpit for the running session: live transcript, token/context telemetry, model and tool switching, ⌘K command palette; zero runtime dependencies.
+- [PiChamber](https://github.com/RyderAsKing/PiChamber) — Self-hosted desktop, browser, and phone workspace for the same Pi session. Extensions can draw native UI in the app and still work in the CLI.
 - [piclaw](https://github.com/rcarmo/piclaw) — "pi coding agent in a technicolor web trenchcoat."
 - [pilish](https://github.com/dnouri/pilish) — Emacs frontend, because of course there's an Emacs frontend.
 
@@ -147,15 +156,19 @@ Multi-extension collections; many of the best single ideas live inside these.
 ## Workflow & Autonomy
 
 - [pi-autoresearch](https://github.com/nicobailon/pi-autoresearch) — Autonomous experiment loop.
+- [pi-coding-harness](https://github.com/0xZeus1111/pi-coding-harness) — Quality-gate template: done means a verify script exits 0, not the agent's word; adds human-approval trails and guardrail memory.
+- [pi-goal](https://github.com/mrq1911/pi-goal) — /goal that keeps pi working until a reviewer, trusting only evidence in the conversation, finds the objective met; adds nothing to the system prompt or tools.
 - [pi-interactive-shell](https://github.com/nicobailon/pi-interactive-shell) — The agent drives interactive CLIs in an observable PTY overlay; you can take over anytime.
 - [pi-model-switch](https://github.com/nicobailon/pi-model-switch) — Let the agent switch models on its own.
 - [pi-prompt-template-model](https://github.com/nicobailon/pi-prompt-template-model) — Model/skill/thinking frontmatter in prompt templates with auto-restore.
+- [pi-tl](https://github.com/aholbreich/pi-tl) — Task board you share with your coding agent, kept in Git: board, now/next summary, refine and implement shortcuts, and agent tools to claim and update tasks.
 
 ## UI & Interaction
 
 - [better-pi-voice](https://github.com/sfgartland/better-pi-voice) — Streaming voice input (Deepgram or local Parakeet) biased with your repo's vocabulary.
 - [pi-annotate](https://github.com/nicobailon/pi-annotate) — Visual feedback from browser to agent: click elements, add comments, fix code.
 - [pi-canvas](https://github.com/jyaunches/pi-canvas) — Interactive TUI canvases (calendar, document, flights) rendered inline.
+- [pi-clickable-paths](https://github.com/kazimshah39/pi-clickable-paths) — Turns local paths in replies into clickable file and folder links, including line and column numbers.
 - [pi-code-render](https://github.com/chengyayu/pi-code-render) — Renders fenced code blocks as theme-colored cards with a one-click `[COPY]` button and a click-to-toggle raw-text view.
 - [pi-design-deck](https://github.com/nicobailon/pi-design-deck) — Present multi-slide design options with high-fidelity previews.
 - [pi-interview-tool](https://github.com/nicobailon/pi-interview-tool) — Interactive forms with keyboard navigation, themes, and image attachments.
@@ -193,8 +206,10 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [groq-anthropic-bridge](https://github.com/badlogic/groq-anthropic-bridge) — Anthropic-API-to-Groq/OpenAI bridge for Kimi K2 and friends.
 - [meridian](https://github.com/rynfar/meridian) — Use a Claude Max subscription with pi, OpenCode, Droid, Aider, and more.
 - [pi-anthropic-auth](https://github.com/gotgenes/pi-anthropic-auth) — Anthropic OAuth compatibility.
+- [pi-antigravity-native](https://github.com/roddcode/pi-antigravity-native) — Google Antigravity ACP bridge for Pi and Gentle Shell, with native tool calls, streamed thinking and subscription quota visibility.
 - [pi-gitlab-duo](https://github.com/badlogic/pi-gitlab-duo) — GitLab Duo provider extension.
 - [pi-llama-cpp](https://github.com/gsanhueza/pi-llama-cpp) — llama.cpp integration for local models.
+- [pi-morse-provider](https://github.com/trymorse/pi-morse-provider) — Provider for Morse: uncensored and standard open-weight models (DeepSeek, GLM, Kimi, Qwen) through a private, OpenAI-compatible API.
 - [pi-synthetic](https://github.com/aliou/pi-synthetic) — Provider for Synthetic (open-source models via Anthropic-compatible API).
 
 ## MCP, ACP & Code Intelligence
@@ -204,8 +219,10 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [pi-acp](https://github.com/svkozak/pi-acp) — ACP adapter; plug pi into Zed and other ACP clients.
 - [pi-agent-scip](https://github.com/austinm911/pi-agent-scip) — SCIP code-intelligence tools.
 - [pi-codeindex](https://github.com/akaza21/pi-codeindex) — Call graphs, structural search, and SCIP support for pi agents and the CLI.
+- [pi-free-search](https://github.com/terry2010/pi-free-search) — Keyless multi-engine web search and page fetch: 25 free engines with failure-classified fallback, consensus fan-out, and live engine health probes.
 - [pi-gitnexus](https://github.com/tintinweb/pi-gitnexus) — GitNexus knowledge-graph integration.
 - [pi-mcp-adapter](https://github.com/nicobailon/pi-mcp-adapter) — Token-efficient MCP adapter.
+- [pi-mcp-bridge](https://github.com/XWIlluDelu/pi-mcp-bridge) — MCP server for reading and continuing native pi sessions from clients like Claude Desktop and Cursor.
 
 ## Sandboxes & Isolation
 
@@ -264,7 +281,10 @@ Cross-agent tools with explicit pi support.
 - [magic-context](https://github.com/cortexkit/magic-context) — Self-managing memory; "the hippocampus for coding agents."
 - [mco](https://github.com/mco-org/mco) — Run selected agents and models in parallel, compare raw answers.
 - [memorix](https://github.com/AVIDS2/memorix) — Cross-agent memory layer via MCP.
+- [Muxflow](https://github.com/gal064/muxflow) — Runs pi, Claude Code, and Codex in local or remote tmux sessions, with SSH access and desktop and Android notifications when an agent needs input.
 - [opencode-power-pack](https://github.com/waybarrios/opencode-power-pack) — 45 rigorous skills for Codex, OpenCode, and pi.
+- [Remembrance](https://github.com/DreamArkInc/remembrance-skills) — Shared, reviewed operational memory for coding agents, with a native Pi extension for skill discovery, preferences, and feedback.
+- [Software Factory](https://github.com/agentrail-co/software-factory) — Runs pi in an isolated workspace and tests its changes offline so you can review the exact commit that passed.
 - [yylo](https://github.com/yylo-dev/yylo) — Command-line orchestrator for coding agents: Pi and Codex subagents, a dedicated branch/worktree per task, and typed task, validation, merge, and release-readiness boundaries.
 
 ## Lore
