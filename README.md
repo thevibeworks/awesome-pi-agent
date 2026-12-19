@@ -62,6 +62,7 @@ The official project and its immediate family.
 
 ## Distros, Forks & Things Built on π
 
+- [Appello Harness](https://github.com/Darktenebr01/appello-harness) — Windows installer and Pi package with a self-hosted web/phone bridge, live browser demo, dynamic Ollama discovery, background jobs, and an Agent teamwork switch.
 - [Elflodge](https://github.com/elflodge/elflodge) — Run sandboxed Pi agents unattended and in parallel through one job API on your own machine, without a dedicated container per job; supports batch automation and structured results.
 - [Harness203](https://github.com/mathaix/harness203) — Open-source agent harness that runs as a Chrome extension, built on the Pi runtime: compare tabs, extract tables and replay tasks on sites where you’re already signed in.
 - [mu](https://github.com/qybaihe/mu) — pi-based agent where a small judge model makes routine calls at 30+ decision points, logged to a local ledger.
