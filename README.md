@@ -81,6 +81,7 @@ The official project and its immediate family.
 - [omp-deck](https://github.com/mcbarlowe/omp-deck) — Cockpit web UI: multi-session chat, kanban, cron routines, Telegram bridge.
 - [omp-desktop](https://github.com/Omnividente/omp-desktop) — Independent Windows/Linux workspace for oh-my-pi with project and session management, provider controls, and native PTY terminals.
 - [omp-herdr-neighbors](https://github.com/ubranch/omp-herdr-neighbors) — Tells your OMP agent which other Herdr agents run beside it: hidden context with their tasks and last replies, refreshed only on change, plus same-file edit warnings.
+- [omp-nav-lens](https://github.com/narimanisakhanov-creator/omp-nav-lens) — See which code searches Oh My Pi repeats and how many bytes they return, locally and without extra model calls.
 - [omp-settings-ru](https://github.com/narimanisakhanov-creator/omp-settings-ru) — Read Oh My Pi’s `/settings` labels and descriptions in Russian without patching OMP.
 - [omp-statusline-studio](https://github.com/narimanisakhanov-creator/omp-statusline-studio) — Edit the Oh My Pi status line and compare layouts at narrower terminal widths before applying them.
 - [omp-uzbek-ste](https://github.com/ubranch/omp-uzbek-ste) — Plain-Uzbek replies under ASD-STE100 rules; `ask` is replaced by a numbered markdown "next step" table you answer with one digit, so decisions work from a phone chat.
