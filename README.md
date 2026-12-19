@@ -96,6 +96,7 @@ Web, desktop, mobile, and editor faces for the same agent.
 - [pi-gui](https://github.com/minghinmatthewlam/pi-gui) — Electron GUI app for the pi runtime.
 - [pi-inspire](https://github.com/XWIlluDelu/pi-inspire) — Browser workbench for taking over a live terminal session, reviewing Git diffs, and running project shells.
 - [pi-mobile](https://github.com/ayagmar/pi-mobile) — Android client with session management over Tailscale.
+- [Pi^n](https://github.com/zhexusun10/Pi-n) — Desktop workbench for reviewing diffs and running Pi agents in parallel, with Git workspace changes passed to dependent tasks.
 - [pi-remote-web-ui](https://github.com/VVander/pi-remote-web-ui) — Minimal web GUI bound to localhost, reached over an SSH tunnel.
 - [pi-vscode](https://github.com/pithings/pi-vscode) — Minimal VS Code extension.
 - [pi-web](https://github.com/agegr/pi-web) — Web UI: session browsing, real-time chat, skill management, file preview.
