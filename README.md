@@ -180,6 +180,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 
 ## Safety & Permissions
 
+- [keyshroud](https://github.com/dinhkarate/keyshroud) — Secrets from an encrypted local vault or Vaultwarden, injected into the commands pi runs and replaced with `<redacted:NAME>` in tool output before the model reads it.
 - [pi-permission-system](https://github.com/MasuRii/pi-permission-system) — Permission enforcement extension.
 - [pi-rewind-hook](https://github.com/nicobailon/pi-rewind-hook) — Rewind file changes with git-based checkpoints and conversation branching.
 - [pi-ssh-remote](https://github.com/cv/pi-ssh-remote) — Redirect all file operations and commands to a remote host via SSH.
