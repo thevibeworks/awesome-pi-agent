@@ -212,6 +212,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [pi-acp](https://github.com/svkozak/pi-acp) — ACP adapter; plug pi into Zed and other ACP clients.
 - [pi-agent-scip](https://github.com/austinm911/pi-agent-scip) — SCIP code-intelligence tools.
 - [pi-codeindex](https://github.com/akaza21/pi-codeindex) — Call graphs, structural search, and SCIP support for pi agents and the CLI.
+- [pi-free-search](https://github.com/terry2010/pi-free-search) — Keyless multi-engine web search and page fetch: 25 free engines with failure-classified fallback, consensus fan-out, and live engine health probes.
 - [pi-gitnexus](https://github.com/tintinweb/pi-gitnexus) — GitNexus knowledge-graph integration.
 - [pi-mcp-adapter](https://github.com/nicobailon/pi-mcp-adapter) — Token-efficient MCP adapter.
 - [pi-mcp-bridge](https://github.com/XWIlluDelu/pi-mcp-bridge) — MCP server for reading and continuing native pi sessions from clients like Claude Desktop and Cursor.
