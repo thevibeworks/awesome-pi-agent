@@ -286,7 +286,7 @@ Cross-agent tools with explicit pi support.
 - [opencode-power-pack](https://github.com/waybarrios/opencode-power-pack) — 45 rigorous skills for Codex, OpenCode, and pi.
 - [Remembrance](https://github.com/DreamArkInc/remembrance-skills) — Shared, reviewed operational memory for coding agents, with a native Pi extension for skill discovery, preferences, and feedback.
 - [Software Factory](https://github.com/agentrail-co/software-factory) — Runs pi in an isolated workspace and tests its changes offline so you can review the exact commit that passed.
-- [TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/pi) — Pi extension (`/tokenops-doctor`) that reads your local pi session files and names the prompts that cost the most, why and what to change, with no model call; the same tool runs in Claude Code, Codex, Gemini CLI and other agents.
+- [TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/pi) — `/tokenops-doctor` names the prompts that cost you the most and what to change, read from local session files with no model call; also for Claude Code, Codex, and Gemini CLI.
 - [yylo](https://github.com/yylo-dev/yylo) — Command-line orchestrator for coding agents: Pi and Codex subagents, a dedicated branch/worktree per task, and typed task, validation, merge, and release-readiness boundaries.
 
 ## Lore
