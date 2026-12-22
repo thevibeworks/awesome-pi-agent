@@ -196,6 +196,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [pi-notify](https://github.com/ferologics/pi-notify) — Native desktop notifications via OSC 777.
 - [pi-notify-pp](https://github.com/kim0/pi-notify-pp) — Rich notifications with tool stats and error tracking.
 - [pi-telegram](https://github.com/badlogic/pi-telegram) — Telegram DM bridge from the author.
+- [pushary-pi](https://github.com/Pushary/pushary-pi) — Approve or deny gated pi and oh-my-pi tool calls from your phone or the terminal; no answer never counts as a yes. Needs a paid Pushary plan.
 
 ## Skills
 
