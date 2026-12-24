@@ -91,6 +91,7 @@ The official project and its immediate family.
 - [omp-you-should-know](https://github.com/ubranch/omp-you-should-know) — Contextual heads-up cards from a side model in the Oh My Pi terminal.
 - [PinkCollab](https://github.com/3xian/PinkCollab) — Native Android client for Oh My Pi (OMP): start coding sessions, follow live progress, and steer them from your phone.
 - [t4-code](https://github.com/LycaonLLC/t4-code) — Open-source desktop app for oh-my-pi.
+- [Tokens On Me](https://tokens-on.me/help/oh-my-pi) — Hosted gateway for workshops and courses: each participant runs oh-my-pi with their own token, budget, and end date on the organizer's OpenAI or Mistral key, without seeing it; closed source, paid after the first allowance.
 
 ## Frontends
 
