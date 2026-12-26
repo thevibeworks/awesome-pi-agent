@@ -243,7 +243,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [agent-cost-dashboard](https://github.com/mrexodia/agent-cost-dashboard) — Web dashboard for API costs across pi, oh-my-pi, Claude Code, Codex, and more.
 - [claude-tap](https://github.com/liaohch3/claude-tap) — Intercept and inspect agent API traffic in a local trace viewer (pi supported).
 - [CodexBar](https://github.com/steipete/CodexBar) — macOS menu bar usage stats across AI coding tools.
-- [context-loom](https://github.com/yanhuojiyusheng/context-loom) — Local HTTP proxy that inspects requests, token treemaps, and prompt-cache hit rates in a web UI, and edits upcoming context on the proxy layer with cache break-even previews without modifying Pi session files.
+- [context-loom](https://github.com/yanhuojiyusheng/context-loom) — Local HTTP proxy that inspects requests, token treemaps, and prompt-cache hit rates in a web UI, and edits upcoming context on the proxy layer with cache break-even previews without modifying Pi session files. Source-available (MIT + NO CLAUDE).
 - [pi-session-manager](https://github.com/Dwsy/pi-session-manager) — Browse, search, and resume pi sessions.
 - [pi-share-hf](https://github.com/badlogic/pi-share-hf) — Collect, review, and upload redacted session files to a Hugging Face dataset.
 - [pi-sub](https://github.com/marckrenn/pi-sub) — Usage-tracking extensions with a shared core and footer widget.
