@@ -215,6 +215,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [pi-anthropic-auth](https://github.com/gotgenes/pi-anthropic-auth) — Anthropic OAuth compatibility.
 - [pi-antigravity-native](https://github.com/roddcode/pi-antigravity-native) — Google Antigravity ACP bridge for Pi and Gentle Shell, with native tool calls, streamed thinking and subscription quota visibility.
 - [pi-gitlab-duo](https://github.com/badlogic/pi-gitlab-duo) — GitLab Duo provider extension.
+- [pi-kunavo](https://github.com/cooldk/pi-kunavo) — Populate pi’s model picker with Kunavo chat models, context limits and listed prices from a cached catalog.
 - [pi-llama-cpp](https://github.com/gsanhueza/pi-llama-cpp) — llama.cpp integration for local models.
 - [pi-morse-provider](https://github.com/trymorse/pi-morse-provider) — Provider for Morse: uncensored and standard open-weight models (DeepSeek, GLM, Kimi, Qwen) through a private, OpenAI-compatible API.
 - [pi-synthetic](https://github.com/aliou/pi-synthetic) — Provider for Synthetic (open-source models via Anthropic-compatible API).
