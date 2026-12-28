@@ -292,6 +292,7 @@ Cross-agent tools with explicit pi support.
 - [memorix](https://github.com/AVIDS2/memorix) — Cross-agent memory layer via MCP.
 - [Muxflow](https://github.com/gal064/muxflow) — Runs pi, Claude Code, and Codex in local or remote tmux sessions, with SSH access and desktop and Android notifications when an agent needs input.
 - [opencode-power-pack](https://github.com/waybarrios/opencode-power-pack) — 45 rigorous skills for Codex, OpenCode, and pi.
+- [Recap](https://github.com/hnaymyh123-henry/claude-recap-skill) — Match decisions in handoffs to the current code so you can resume a project in pi with one concrete next step.
 - [Remembrance](https://github.com/DreamArkInc/remembrance-skills) — Shared, reviewed operational memory for coding agents, with a native Pi extension for skill discovery, preferences, and feedback.
 - [Software Factory](https://github.com/agentrail-co/software-factory) — Runs pi in an isolated workspace and tests its changes offline so you can review the exact commit that passed.
 - [TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/pi) — `/tokenops-doctor` names the prompts that cost you the most and what to change, read from local session files with no model call; also for Claude Code, Codex, and Gemini CLI.
