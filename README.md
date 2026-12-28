@@ -295,6 +295,7 @@ Cross-agent tools with explicit pi support.
 - [Recap](https://github.com/hnaymyh123-henry/claude-recap-skill) — Match decisions in handoffs to the current code so you can resume a project in pi with one concrete next step.
 - [Remembrance](https://github.com/DreamArkInc/remembrance-skills) — Shared, reviewed operational memory for coding agents, with a native Pi extension for skill discovery, preferences, and feedback.
 - [Software Factory](https://github.com/agentrail-co/software-factory) — Runs pi in an isolated workspace and tests its changes offline so you can review the exact commit that passed.
+- [still-stands](https://github.com/hnaymyh123-henry/still-stands) — Keeps the user's original instructions and quote-checked rules across compactions in pi, Claude Code and DeepSeek Harness. Pi support is in beta.
 - [TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/pi) — `/tokenops-doctor` names the prompts that cost you the most and what to change, read from local session files with no model call; also for Claude Code, Codex, and Gemini CLI.
 - [yylo](https://github.com/yylo-dev/yylo) — Command-line orchestrator for coding agents: Pi and Codex subagents, a dedicated branch/worktree per task, and typed task, validation, merge, and release-readiness boundaries.
 
