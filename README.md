@@ -295,7 +295,7 @@ Cross-agent tools with explicit pi support.
 - [Remembrance](https://github.com/DreamArkInc/remembrance-skills) — Shared, reviewed operational memory for coding agents, with a native Pi extension for skill discovery, preferences, and feedback.
 - [Software Factory](https://github.com/agentrail-co/software-factory) — Runs pi in an isolated workspace and tests its changes offline so you can review the exact commit that passed.
 - [TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/pi) — `/tokenops-doctor` names the prompts that cost you the most and what to change, read from local session files with no model call; also for Claude Code, Codex, and Gemini CLI.
-- [Uncrooked](https://github.com/uncrooked/homebrew-tap) — Native Mac app for web UI reviews: point at elements in Chrome, Safari, Edge, Brave, or Vivaldi while talking, sending a picture of what was on the screen with a number on each thing and the source file and line into waiting, working, or closed pi chats (10 recordings free, then US$15/mo or US$99/yr).
+- [Uncrooked](https://github.com/uncrooked/homebrew-tap) — Mac app for web UI reviews: point at elements on your page while talking, and pi gets your words, a numbered screenshot, and the source file and line. Closed source, paid after 10 recordings.
 - [yylo](https://github.com/yylo-dev/yylo) — Command-line orchestrator for coding agents: Pi and Codex subagents, a dedicated branch/worktree per task, and typed task, validation, merge, and release-readiness boundaries.
 
 ## Lore
