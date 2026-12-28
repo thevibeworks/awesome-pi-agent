@@ -214,6 +214,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [meridian](https://github.com/rynfar/meridian) — Use a Claude Max subscription with pi, OpenCode, Droid, Aider, and more.
 - [pi-anthropic-auth](https://github.com/gotgenes/pi-anthropic-auth) — Anthropic OAuth compatibility.
 - [pi-antigravity-native](https://github.com/roddcode/pi-antigravity-native) — Google Antigravity ACP bridge for Pi and Gentle Shell, with native tool calls, streamed thinking and subscription quota visibility.
+- [pi-droprouter](https://github.com/JaredStivala/pi-droprouter) — Provider for DropRouter, a prepaid API that passes GPT, Claude, Gemini, GLM and more to third-party suppliers, with a live model list, context limits and prices.
 - [pi-gitlab-duo](https://github.com/badlogic/pi-gitlab-duo) — GitLab Duo provider extension.
 - [pi-kunavo](https://github.com/cooldk/pi-kunavo) — Populate pi’s model picker with Kunavo chat models, context limits and listed prices from a cached catalog.
 - [pi-llama-cpp](https://github.com/gsanhueza/pi-llama-cpp) — llama.cpp integration for local models.
