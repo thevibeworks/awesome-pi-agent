@@ -298,6 +298,7 @@ Cross-agent tools with explicit pi support.
 - [Software Factory](https://github.com/agentrail-co/software-factory) — Runs pi in an isolated workspace and tests its changes offline so you can review the exact commit that passed.
 - [still-stands](https://github.com/hnaymyh123-henry/still-stands) — Keeps the user's original instructions and quote-checked rules across compactions in pi, Claude Code and DeepSeek Harness. Pi support is in beta.
 - [TokenOps](https://github.com/theagentplane/tokenops/tree/main/integrations/pi) — `/tokenops-doctor` names the prompts that cost you the most and what to change, read from local session files with no model call; also for Claude Code, Codex, and Gemini CLI.
+- [Uncrooked](https://github.com/uncrooked/homebrew-tap) — Mac app for web UI reviews: point at elements on your page while talking, and pi gets your words, a numbered screenshot, and the source file and line. Closed source, paid after 10 recordings.
 - [yylo](https://github.com/yylo-dev/yylo) — Command-line orchestrator for coding agents: Pi and Codex subagents, a dedicated branch/worktree per task, and typed task, validation, merge, and release-readiness boundaries.
 
 ## Lore
