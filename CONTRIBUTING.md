@@ -9,6 +9,8 @@ Additions welcome. The bar is low in spirit and firm in practice:
 4. **One line** — `- [name](url) — what it does and why it's useful.`
    Descriptions state value, not adjectives.
 5. **Alphabetical** — within its section. π doesn't play favorites.
+6. **No surprises** — if it is paid, closed source, restricted by its license,
+   or sends prompts to a third party, the line says so.
 
 ## How
 
