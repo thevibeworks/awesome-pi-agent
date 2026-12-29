@@ -171,6 +171,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 
 - [better-pi-voice](https://github.com/sfgartland/better-pi-voice) — Streaming voice input (Deepgram or local Parakeet) biased with your repo's vocabulary.
 - [pi-annotate](https://github.com/nicobailon/pi-annotate) — Visual feedback from browser to agent: click elements, add comments, fix code.
+- [pi-ask-tool](https://github.com/elfenomenokim/pi-ask-tool) — One `ask` tool for a select, yes/no or text question mid-task; without a screen the agent is told to decide and say what it assumed.
 - [pi-canvas](https://github.com/jyaunches/pi-canvas) — Interactive TUI canvases (calendar, document, flights) rendered inline.
 - [pi-claude-code-ui](https://github.com/FammasMaz/pi-claude-code-ui) — Claude Code-style tool rows: consecutive calls fold into one sentence, edits show highlighted diffs, and colors follow your terminal theme.
 - [pi-clickable-paths](https://github.com/kazimshah39/pi-clickable-paths) — Turns local paths in replies into clickable file and folder links, including line and column numbers.
