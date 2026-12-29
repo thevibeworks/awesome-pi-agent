@@ -175,9 +175,11 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [pi-claude-code-ui](https://github.com/FammasMaz/pi-claude-code-ui) — Claude Code-style tool rows: consecutive calls fold into one sentence, edits show highlighted diffs, and colors follow your terminal theme.
 - [pi-clickable-paths](https://github.com/kazimshah39/pi-clickable-paths) — Turns local paths in replies into clickable file and folder links, including line and column numbers.
 - [pi-code-render](https://github.com/chengyayu/pi-code-render) — Renders fenced code blocks as theme-colored cards with a one-click `[COPY]` button and a click-to-toggle raw-text view.
+- [pi-composer](https://github.com/reemus-dev/pi-composer) — A prompt editor with mouse selection and draft stashing. Attach and preview images. Search and reuse prompts and screenshots across sessions and projects.
 - [pi-design-deck](https://github.com/nicobailon/pi-design-deck) — Present multi-slide design options with high-fidelity previews.
 - [pi-interview-tool](https://github.com/nicobailon/pi-interview-tool) — Interactive forms with keyboard navigation, themes, and image attachments.
 - [pi-powerline-footer](https://github.com/nicobailon/pi-powerline-footer) — Powerline status bar with git integration and token intelligence.
+- [pi-presentable](https://github.com/reemus-dev/pi-presentable) — An extensible conversation view for Pi’s native TUI with foldable tool activity, word-level diffs, mouse and keyboard navigation, and copying that preserves source formatting.
 - [pi-screenshots-picker](https://github.com/Graffioh/pi-screenshots-picker) — Better screenshot selection.
 - [pi-skill-palette](https://github.com/nicobailon/pi-skill-palette) — VS Code-style command palette for skills.
 - [pi-super-curl](https://github.com/Graffioh/pi-super-curl) — curl requests with coding-agent superpowers.
