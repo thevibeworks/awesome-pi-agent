@@ -232,6 +232,7 @@ Multi-extension collections; many of the best single ideas live inside these.
 - [pi-gitnexus](https://github.com/tintinweb/pi-gitnexus) — GitNexus knowledge-graph integration.
 - [pi-mcp-adapter](https://github.com/nicobailon/pi-mcp-adapter) — Token-efficient MCP adapter.
 - [pi-mcp-bridge](https://github.com/XWIlluDelu/pi-mcp-bridge) — MCP server for reading and continuing native pi sessions from clients like Claude Desktop and Cursor.
+- [pi-web-automatio](https://github.com/automatio-co/pi-web-automatio) — Web search, page reading, screenshots and research tasks through the Automatio API; paid service (free credits to start) that receives your queries and task texts.
 
 ## Sandboxes & Isolation
 
