@@ -285,6 +285,7 @@ Cross-agent tools with explicit pi support.
 - [bitrouter](https://github.com/bitrouter/bitrouter) — Model router that continuously improves agentic workflows across harnesses.
 - [bug-hunter](https://github.com/codexstar69/bug-hunter) — Adversarial multi-agent bug hunter with auto-fix, pi among supported agents.
 - [claude_codex_bridge](https://github.com/SeemSeam/claude_codex_bridge) — Visible multi-agent CLI workspace mixing pi with Codex, Claude, Gemini, and more.
+- [find-agent-pane](https://github.com/elfenomenokim/find-agent-pane) — Names the coding agent running in each tmux pane (pi, Claude Code, Codex and others) by reading the processes behind it, with no hooks or plugins.
 - [gob](https://github.com/juanibiapina/gob) — Process manager for AI agents with background jobs and a TUI.
 - [hcom](https://github.com/aannoo/hcom) — Let agents message, watch, and spawn each other across terminals.
 - [JustSessions](https://github.com/yangzichao/JustSessions) — Native Mac workspace to browse, search, and resume pi, Claude Code, Codex, and other coding-agent sessions in their original CLIs.
